@@ -1,0 +1,57 @@
+###
+
+# curl -X 'POST'
+#  'http://localhost:8081/api/books/create'
+#  -H 'accept: */*'
+#  -H 'Content-Type: application/json'
+#  -d '{
+#  "title": "string",
+#  "author": "string",
+#  "category": "string",
+#  "rating": 1
+#}'
+POST http://localhost:8081/api/books/create
+accept: */*
+Content-Type: application/json
+
+{
+  "title": "string",
+  "author": "string",
+  "category": "string",
+  "rating": -1
+}
+
+###
+
+# curl -X 'GET'
+#  'http://localhost:8081/api/books/1'
+#  -H 'accept: */*'
+GET http://localhost:8081/api/books/1
+accept: */*
+
+###
+
+# curl -X 'PUT'
+#  'http://localhost:8081/api/books/1'
+#  -H 'accept: */*'
+#  -H 'Content-Type: application/json'
+#  -d '{
+#  "title": "string",
+#  "author": "string",
+#  "category": "string",
+#  "rating": 1
+#}'
+PUT http://localhost:8081/api/books/1
+accept: */*
+Content-Type: application/json
+
+{
+  "title": "string",
+  "author": "string",
+  "category": "string",
+  "rating": 1
+}
+
+###
+
+
